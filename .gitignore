@@ -1,0 +1,9 @@
+build/
+tests/snapshots/*.query.pq
+~$*.xlsx
+.venv/*
+__pycache__/
+
+AGENTS.md
+debug.log
+.vscode/*
